@@ -29,13 +29,22 @@
       text-align: center;
     }
 
-    /* Logo */
-    .logo {
-      width: 160px;
-      max-height: 130px;
-      object-fit: contain;
+    .logo-container {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 160px;
+  max-height: 130px;
+  object-fit: contain;
+  display: block;
       margin-bottom: 20px;
-    }
+}
+
+    /* Logo */
 
     /* Main heading */
     h1 {
@@ -203,17 +212,16 @@
   <main class="container">
 
     <!-- AGY Branding -->
+<div class="logo-container">
     <img
       src="../assets/agy-logo.png"
       alt="AGY Logo"
       class="logo"
     >
+</div>
 
-    <h1>AGY</h1>
+    <h1>AGY Concerts</h1>
     <p class="artist-name">Al Gomhour Yoghani</p>
-
-    <h2 class="section-title">Upcoming Concerts</h2>
-    <p class="subtitle">Join us at our upcoming shows</p>
 
     <!-- Concerts in chronological order -->
     <div class="concerts">
